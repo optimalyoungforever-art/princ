@@ -11,7 +11,7 @@
     <!-- Header Section -->
     <header>
         <h1>Richard</h1>
-        <p>Welcome to my personal website</p>
+        <p>Welcome to Richard personal website</p>
         <nav>
             <ul>
                 <li><a href="#about">About Me</a></li>
